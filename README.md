@@ -2,7 +2,7 @@
 
 # SYNΑΛΗΘΕΙΑ
 
-A byte-matching decompilation of Pokémon Black and White. The same source builds the English, French, German, Italian and Spanish cartridges.
+A byte-matching decompilation of Pokémon Black and White **AND** BW2!. The same source builds the English, French, German, Italian and Spanish cartridges.
 
 [![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/Fpyemx4qp)
 
